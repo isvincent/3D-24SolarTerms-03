@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1630"/><stop offset="1" stop-color="#1a201c"/></linearGradient>
+    <radialGradient id="sun"><stop offset="0" stop-color="#fff0be"/><stop offset=".55" stop-color="#ffd65a"/><stop offset="1" stop-color="#ffb43c"/></radialGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#ffbe3c" stop-opacity=".7"/><stop offset="1" stop-color="#ffbe3c" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g fill="none" stroke-width="56">
+    <circle cx="256" cy="256" r="187" stroke="#5cbf60" stroke-dasharray="281 894" transform="rotate(-90 256 256)"/>
+    <circle cx="256" cy="256" r="187" stroke="#e8603c" stroke-dasharray="281 894" transform="rotate(0 256 256)"/>
+    <circle cx="256" cy="256" r="187" stroke="#e0a526" stroke-dasharray="281 894" transform="rotate(90 256 256)"/>
+    <circle cx="256" cy="256" r="187" stroke="#4a90e2" stroke-dasharray="281 894" transform="rotate(180 256 256)"/>
+  </g>
+  <g stroke="#0e1630" stroke-width="6">
+    <path d="M256 40V108M256 404V472M40 256H108M404 256H472" transform="rotate(0 256 256)"/>
+    <path d="M256 40V108M256 404V472M40 256H108M404 256H472" transform="rotate(15 256 256)"/>
+    <path d="M256 40V108M256 404V472M40 256H108M404 256H472" transform="rotate(30 256 256)"/>
+    <path d="M256 40V108M256 404V472M40 256H108M404 256H472" transform="rotate(45 256 256)"/>
+    <path d="M256 40V108M256 404V472M40 256H108M404 256H472" transform="rotate(60 256 256)"/>
+    <path d="M256 40V108M256 404V472M40 256H108M404 256H472" transform="rotate(75 256 256)"/>
+  </g>
+  <circle cx="256" cy="256" r="110" fill="url(#glow)"/>
+  <circle cx="256" cy="256" r="66" fill="url(#sun)"/>
+  <circle cx="124" cy="124" r="38" fill="#0e1630"/>
+  <circle cx="124" cy="124" r="28" fill="#4aa8ff" stroke="#fff" stroke-width="4"/>
+</svg>
